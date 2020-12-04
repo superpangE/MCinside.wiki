@@ -20,8 +20,6 @@
     <ul>
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Week1.-Express-%ED%95%99%EC%8A%B5"> Week1. Express - 기훈</a> </li>
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Week1.-Express-%ED%95%99%EC%8A%B5_pang"> Week1. Express - 민창</a> </li>
-
-
     </ul>
   </div>
 </details>
