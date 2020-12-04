@@ -10,6 +10,7 @@
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Day-1-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day1 스크럼</a> </li>
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Day-2-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day2 스크럼</a> </li>
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Day-2-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day3 스크럼</a> </li>
+      <li> <a href="https://github.com/superpangE/MCinside/wiki/Day4-%EC%8A%A4%ED%81%AC%EB%9F%BC"> Day4 스크럼</a> </li>
     </ul>
   </div>
 </details>
