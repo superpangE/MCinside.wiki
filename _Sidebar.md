@@ -24,7 +24,7 @@
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Week1.-Express-%ED%95%99%EC%8A%B5"> Week1. Express - 기훈</a> </li>
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Week1.-Express-%ED%95%99%EC%8A%B5_pang"> Week1. Express - 민창</a> </li>
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Week2.-%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C-%EC%A0%95%EB%A6%AC---%EA%B8%B0%ED%9B%88"> Week2. 운영체제 - 기훈</a> </li>
-      <li> <a href="https://github.com/superpangE/MCinside/wiki/Week2.-Express---%EB%AF%BC%EC%B0%BD"> Week2. 운영체제 - 민창</a> </li>
+      <li> <a href="https://github.com/superpangE/MCinside/wiki/Week2.-%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C---%EB%AF%BC%EC%B0%BD"> Week2. 운영체제 - 민창</a> </li>
     </ul>
   </div>
 </details>
