@@ -1,4 +1,4 @@
-# AH - Algorithm-Helper
+# MCinside
 
 # 팀원
 
