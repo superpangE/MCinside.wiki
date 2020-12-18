@@ -2,7 +2,7 @@
 
 ### 🌃 MCinside
 - [기획서](https://docs.google.com/presentation/d/1up9b13L1eodgSs0WBs8yH4EUEnq_RRMrBL_B6xKHjdM/edit#slide=id.p)
-
+- [CS 팀 노션](https://www.notion.so/ee7ef0c29a1e4e6aadbd542df5ddb694)
 <details>
   <summary>⛺ 스크럼 </summary>
   <div markdown="1">
@@ -31,4 +31,5 @@
     </ul>
   </div>
 </details>
+
 
