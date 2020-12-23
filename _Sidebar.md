@@ -32,7 +32,7 @@
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Week3.-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0---%EC%9D%B4%EA%B8%B0%ED%9B%88"> Week3. 자료구조 - 기훈</a> </li>
       <li> <a href="https://github.com/superpangE/MCinside/wiki/Week3.-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0---%EB%AF%BC%EC%B0%BD"> Week3. 자료구조 - 민창</a> </li>
 
-    </ul>
+    
   </div>
 </details>
 
